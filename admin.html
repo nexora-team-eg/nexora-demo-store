@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>لوحة الأوردرات | لمسة فرح</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FCF8F3;--card:#fff;--ink:#2A211B;--muted:#8B7A6C;--line:#EDE1D4;--brand:#8C3B2E;--brand-dark:#6F2C22;--brand-soft:#FBEDE8;--gold:#B98A4B;--ok:#2F6B4F;--radius:18px;--shadow:0 10px 30px rgba(74,44,26,.08)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Tajawal",system-ui,"Segoe UI",Tahoma,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--brand)}
+.wrap{max-width:960px;margin:0 auto;padding:18px 16px 60px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px}
+.mark{width:34px;height:34px;border-radius:12px;background:var(--brand);color:#fff;display:grid;place-items:center;font-size:17px}
+.sub{color:var(--muted);font-size:13px;font-weight:500}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px}
+.login{max-width:420px;margin:8vh auto 0}
+label{display:block;font-size:13px;font-weight:700;margin:0 0 6px}
+input,button{font-family:inherit}
+.inp{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:12px;font-size:15px;background:#fff;color:var(--ink)}
+.inp:focus{outline:2px solid var(--brand-soft);border-color:var(--brand)}
+.btn{border:0;border-radius:12px;padding:13px 18px;font-size:15px;font-weight:700;cursor:pointer;background:var(--brand);color:#fff}
+.btn:hover{background:var(--brand-dark)}
+.btn.ghost{background:transparent;color:var(--brand);border:1px solid var(--line)}
+.btn.sm{padding:7px 12px;font-size:13px;border-radius:10px}
+.err{color:#A32A2A;font-size:13px;margin-top:10px;display:none}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.stat b{display:block;font-size:22px;line-height:1.2}
+.stat span{color:var(--muted);font-size:12px;font-weight:600}
+.tools{display:flex;gap:8px;margin:12px 0 6px;flex-wrap:wrap}
+.tools .inp{flex:1;min-width:180px}
+.o{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:14px;margin-top:12px}
+.o-h{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.o-no{font-weight:800;font-size:15px}
+.o-when{color:var(--muted);font-size:12px}
+.chip{font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--brand-soft);color:var(--brand)}
+.chip.ok{background:#E9F3EE;color:var(--ok)}
+.chip.mut{background:#F1EDE7;color:var(--muted)}
+.rows{margin:10px 0 0;font-size:14px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px dashed var(--line)}
+.row:last-child{border:0}
+.row span:first-child{color:var(--muted);font-size:13px}
+.row span:last-child{text-align:left;font-weight:600}
+.items{margin:10px 0 0;padding:10px 12px;background:var(--brand-soft);border-radius:12px;font-size:13.5px}
+.items div{display:flex;justify-content:space-between;gap:10px;padding:2px 0}
+.total{font-weight:800;color:var(--brand)}
+.acts{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap}
+.wa{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-weight:700;font-size:13px;color:var(--ok);border:1px solid var(--line);border-radius:10px;padding:7px 12px}
+.empty{text-align:center;color:var(--muted);padding:40px 10px}
+.foot{text-align:center;color:var(--muted);font-size:12px;margin-top:26px}
+@media(max-width:560px){.stats{grid-template-columns:1fr 1fr}.stat:last-child{grid-column:span 2}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="brand"><div class="mark">🎁</div><div>لمسة فرح<div class="sub">لوحة الأوردرات</div></div></div>
+    <div id="topActions"></div>
+  </div>
+
+  <div id="login" class="card login">
+    <h2 style="margin:0 0 6px;font-size:19px">دخول اللوحة</h2>
+    <p class="sub" style="margin:0 0 16px">اكتب كلمة السر بتاعة اللوحة عشان تشوف الأوردرات.</p>
+    <label for="pw">كلمة السر</label>
+    <input id="pw" class="inp" type="password" autocomplete="current-password" placeholder="••••••••">
+    <button id="loginBtn" class="btn" style="width:100%;margin-top:14px">دخول</button>
+    <div id="loginErr" class="err"></div>
+  </div>
+
+  <div id="app" style="display:none">
+    <div class="stats">
+      <div class="stat"><b id="sCount">0</b><span>إجمالي الأوردرات</span></div>
+      <div class="stat"><b id="sToday">0</b><span>أوردرات النهارده</span></div>
+      <div class="stat"><b id="sTotal">0</b><span>إجمالي المبيعات (ج.م)</span></div>
+    </div>
+    <div class="tools">
+      <input id="q" class="inp" placeholder="دوّر برقم الأوردر أو الاسم أو الموبايل">
+      <button id="refresh" class="btn ghost">تحديث</button>
+    </div>
+    <div id="list"></div>
+    <div class="foot">البيانات محفوظة في Google Sheets — آخر تحديث: <span id="stamp">—</span></div>
+  </div>
+</div>
+
+<script>
+var API = 'https://script.google.com/macros/s/AKfycbzSoDIWCDSyjKq7Vi8mUlUHHRqj209i4rLjcfM2r_PimWPNYFaU4NQFmE-feL_2MVz2/exec';
+var PW = sessionStorage.getItem('lf_pw') || '';
+var ORDERS = [];
+var $ = function(s){ return document.querySelector(s); };
+
+function post(body){
+  return fetch(API, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body: JSON.stringify(body)})
+    .then(function(r){ if(!r.ok) throw new Error('http '+r.status); return r.json(); });
+}
+function jsonp(body){
+  return new Promise(function(res, rej){
+    var cb = 'lfCb' + Math.random().toString(36).slice(2);
+    var url = API + '?action=' + encodeURIComponent(body.action) + '&cb=' + cb;
+    if (body.pw) url += '&pw=' + encodeURIComponent(body.pw);
+    if (body.no) url += '&no=' + encodeURIComponent(body.no);
+    if (body.status) url += '&status=' + encodeURIComponent(body.status);
+    var s = document.createElement('script');
+    var t = setTimeout(function(){ cleanup(); rej(new Error('timeout')); }, 20000);
+    function cleanup(){ clearTimeout(t); delete window[cb]; if (s.parentNode) s.parentNode.removeChild(s); }
+    window[cb] = function(d){ cleanup(); res(d); };
+    s.onerror = function(){ cleanup(); rej(new Error('script error')); };
+    s.src = url;
+    document.body.appendChild(s);
+  });
+}
+function call(body){
+  return post(body).catch(function(){ return jsonp(body); });
+}
+function egp(n){ return Number(n||0).toLocaleString('en-US'); }
+function when(iso){
+  if(!iso) return '';
+  var d = new Date(iso);
+  if (isNaN(d)) return iso;
+  var opts = {day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit'};
+  return d.toLocaleString('ar-EG', opts);
+}
+function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g, function(c){ return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]; }); }
+
+function render(){
+  var q = ($('#q').value || '').trim().toLowerCase();
+  var rows = ORDERS.filter(function(o){
+    if(!q) return true;
+    return (o.no+' '+o.name+' '+o.phone+' '+o.area+' '+o.gov).toLowerCase().indexOf(q) > -1;
+  });
+  var today = new Date().toDateString();
+  var tCount = 0, tSum = 0;
+  ORDERS.forEach(function(o){
+    var d = new Date(o.received_at);
+    if (!isNaN(d) && d.toDateString() === today) tCount++;
+    tSum += Number(o.total||0);
+  });
+  $('#sCount').textContent = ORDERS.length;
+  $('#sToday').textContent = tCount;
+  $('#sTotal').textContent = egp(tSum);
+  $('#stamp').textContent = new Date().toLocaleTimeString('ar-EG', {hour:'2-digit',minute:'2-digit'});
+
+  if(!rows.length){
+    $('#list').innerHTML = '<div class="card empty">مفيش أوردرات لسه' + (q ? ' تطابق البحث' : '') + '.</div>';
+    return;
+  }
+  $('#list').innerHTML = rows.map(function(o){
+    var st = o.status || 'جديد';
+    var cls = st === 'تم التوصيل' ? 'chip ok' : (st === 'ملغي' ? 'chip mut' : 'chip');
+    var items = String(o.items||'').split(' | ').filter(Boolean).map(function(line){
+      return '<div><span>' + esc(line) + '</span></div>';
+    }).join('');
+    return '<div class="o">' +
+      '<div class="o-h"><div><div class="o-no">' + esc(o.no) + '</div><div class="o-when">' + esc(when(o.received_at)) + '</div></div><div class="' + cls + '">' + esc(st) + '</div></div>' +
+      '<div class="rows">' +
+        '<div class="row"><span>الاسم</span><span>' + esc(o.name) + '</span></div>' +
+        '<div class="row"><span>الموبايل</span><span>' + esc(o.phone) + '</span></div>' +
+        '<div class="row"><span>العنوان</span><span>' + esc(o.gov) + ' — ' + esc(o.area) + ' — ' + esc(o.address) + '</span></div>' +
+        '<div class="row"><span>ميعاد التوصيل</span><span>' + esc(o.slot) + '</span></div>' +
+        '<div class="row"><span>طريقة الدفع</span><span>' + esc(o.pay) + '</span></div>' +
+        (o.note ? '<div class="row"><span>كارت الإهداء</span><span>' + esc(o.note) + '</span></div>' : '') +
+      '</div>' +
+      '<div class="items">' + items + '<div class="total"><span>الإجمالي</span><span>' + egp(o.total) + ' ج.م</span></div></div>' +
+      '<div class="acts">' +
+        '<a class="wa" href="https://wa.me/2' + esc(String(o.phone||'').replace(/^0/,'')) + '" target="_blank" rel="noopener">واتساب العميل</a>' +
+        '<a class="wa" href="tel:' + esc(o.phone) + '">اتصال</a>' +
+        '<button class="btn sm ghost" data-st="تم التأكيد" data-no="' + esc(o.no) + '">تأكيد</button>' +
+        '<button class="btn sm ghost" data-st="تم التوصيل" data-no="' + esc(o.no) + '">تم التوصيل</button>' +
+        '<button class="btn sm ghost" data-st="ملغي" data-no="' + esc(o.no) + '">إلغاء</button>' +
+      '</div></div>';
+  }).join('');
+}
+
+function load(){
+  $('#loginErr').style.display = 'none';
+  return call({action:'list', pw: PW}).then(function(d){
+    if(!d || !d.ok){
+      if (d && d.error === 'auth') { logout(true); return; }
+      throw new Error('bad response');
+    }
+    ORDERS = d.orders || [];
+    $('#login').style.display = 'none';
+    $('#app').style.display = 'block';
+    $('#topActions').innerHTML = '<button id="out" class="btn ghost sm">خروج</button>';
+    $('#out').onclick = function(){ logout(false); };
+    render();
+  });
+}
+
+function logout(msg){
+  sessionStorage.removeItem('lf_pw'); PW = '';
+  $('#app').style.display = 'none'; $('#login').style.display = 'block';
+  $('#topActions').innerHTML = '';
+  if (msg) { $('#loginErr').textContent = 'كلمة السر غلط، جرّب تاني.'; $('#loginErr').style.display = 'block'; }
+}
+
+$('#loginBtn').onclick = function(){
+  var v = $('#pw').value.trim();
+  if(!v){ return; }
+  PW = v; sessionStorage.setItem('lf_pw', v);
+  $('#loginBtn').disabled = true; $('#loginBtn').textContent = 'بيدخل...';
+  load().catch(function(){
+    $('#loginBtn').disabled = false; $('#loginBtn').textContent = 'دخول';
+    $('#loginErr').textContent = 'مش عارف أوصل للبيانات، جرّب تاني.';
+    $('#loginErr').style.display = 'block';
+  }).then(function(){
+    $('#loginBtn').disabled = false; $('#loginBtn').textContent = 'دخول';
+  });
+};
+$('#pw').addEventListener('keydown', function(e){ if(e.key === 'Enter') $('#loginBtn').click(); });
+$('#refresh').onclick = function(){ load().catch(function(){}); };
+$('#q').oninput = render;
+$('#list').addEventListener('click', function(e){
+  var b = e.target.closest('button[data-st]');
+  if(!b) return;
+  var no = b.getAttribute('data-no'), st = b.getAttribute('data-st');
+  b.disabled = true;
+  call({action:'status', pw: PW, no: no, status: st}).then(function(d){
+    if(d && d.ok){ ORDERS = ORDERS.map(function(o){ if(o.no === no) o.status = st; return o; }); render(); }
+    else { b.disabled = false; alert('مش عارف أعدّل الحالة، جرّب تاني.'); }
+  }).catch(function(){ b.disabled = false; alert('مش عارف أعدّل الحالة، جرّب تاني.'); });
+});
+
+if (PW) { load().catch(function(){ $('#login').style.display='block'; }); }
+</script>
+</body>
+</html>
