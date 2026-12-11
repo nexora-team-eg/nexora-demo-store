@@ -10,18 +10,18 @@ const CART_KEY = 'lf_cart_v1';
 const ORDER_KEY = 'lf_orders_v1';
 
 const CATS = [
-  { id: 'boxes',       name: 'بوكسات هدايا',  desc: 'جاهزة للإهداء',   img: 'sabah-kheir-box.webp' },
-  { id: 'flowers',     name: 'ورد وشوكولاتة', desc: 'توصيل نفس اليوم', img: 'red-roses.webp' },
-  { id: 'perfumes',    name: 'عطور وبخور',    desc: 'عود ومسك',        img: 'oud-perfume.webp' },
-  { id: 'accessories', name: 'إكسسوارات',     desc: 'فضة وساعات',      img: 'name-necklace.webp' },
-  { id: 'decor',       name: 'ديكور البيت',   desc: 'لمسة دافية',      img: 'candle-vase.webp' }
+  { id: 'boxes',       name: 'بوكسات هدايا',  desc: 'جاهزة للإهداء',   img: '4-sabah-kheir-box.webp' },
+  { id: 'flowers',     name: 'ورد وشوكولاتة', desc: 'توصيل نفس اليوم', img: '9-red-roses.webp' },
+  { id: 'perfumes',    name: 'عطور وبخور',    desc: 'عود ومسك',        img: '11-oud-perfume.webp' },
+  { id: 'accessories', name: 'إكسسوارات',     desc: 'فضة وساعات',      img: '14-name-necklace.webp' },
+  { id: 'decor',       name: 'ديكور البيت',   desc: 'لمسة دافية',      img: '17-candle-vase.webp' }
 ];
 
 const OCCASIONS = [
-  { id: 'birthday', name: 'عيد ميلاد',       sub: 'بوكس وشمعات وبالونات', img: 'birthday-box.webp' },
-  { id: 'wedding',  name: 'زفاف وخطوبة',     sub: 'ورد وبوكسات فخمة',     img: 'red-roses.webp' },
-  { id: 'newborn',  name: 'مولود جديد',      sub: 'هدايا للبيبي',         img: 'newborn-box.webp' },
-  { id: 'romantic', name: 'ذكرى ورومانسية',  sub: 'ورد وشوكولاتة وعطر',   img: 'chocolate-box.webp' }
+  { id: 'birthday', name: 'عيد ميلاد',       sub: 'بوكس وشمعات وبالونات', img: '7-birthday-box.webp' },
+  { id: 'wedding',  name: 'زفاف وخطوبة',     sub: 'ورد وبوكسات فخمة',     img: '9-red-roses.webp' },
+  { id: 'newborn',  name: 'مولود جديد',      sub: 'هدايا للبيبي',         img: '6-newborn-box.webp' },
+  { id: 'romantic', name: 'ذكرى ورومانسية',  sub: 'ورد وشوكولاتة وعطر',   img: '10-chocolate-box.webp' }
 ];
 
 const GOVS = [
@@ -36,112 +36,112 @@ const GOVS = [
 const PRODUCTS = [
   {
     id: 'sabah-kheir-box', name: 'بوكس صباح الخير', cat: 'boxes', occ: ['romantic', 'birthday'],
-    price: 850, img: 'sabah-kheir-box.webp', badge: 'الأكثر مبيعاً', rating: 4.8, reviews: 74,
+    price: 850, img: '4-sabah-kheir-box.webp', badge: 'الأكثر مبيعاً', rating: 4.8, reviews: 74,
     short: 'فطار كامل مع قهوة ووردة، يوصلك لحد باب البيت.',
     desc: 'بوكس كرافت مبطّن ورق، فيه كرواسون طازة، جرة عسل طبيعي، باكيت قهوة مختصة ووردة بلون الباستيل. بنجهزه الصبح وبنوصله في نفس اليوم جوه القاهرة والجيزة.',
     contents: ['٢ كرواسون بالزبدة', 'جرة عسل طبيعي ١٢٠ جم', 'باكيت قهوة مختصة', 'وردة باستيل + كارت إهداء']
   },
   {
     id: 'thanks-box', name: 'بوكس شكراً من القلب', cat: 'boxes', occ: ['birthday'],
-    price: 1150, img: 'thanks-box.webp', rating: 4.7, reviews: 41,
+    price: 1150, img: '5-thanks-box.webp', rating: 4.7, reviews: 41,
     short: 'شمعة وورد مجفف وصابونة طبيعية، تقول شكراً من غير كلام.',
     desc: 'هدية للحد اللي وقف معاك: شمعة صويا بريحة الفانيلا، بوكيه ورد مجفف بيدوم، صابونة طبيعية بالجليسرين، وكارت بنكتب عليه رسالتك بخط اليد.',
     contents: ['شمعة صويا ١٨٠ جم', 'بوكيه ورد مجفف', 'صابونة طبيعية', 'كارت إهداء بخط اليد']
   },
   {
     id: 'newborn-box', name: 'بوكس مولود جديد', cat: 'boxes', occ: ['newborn'],
-    price: 1350, img: 'newborn-box.webp', rating: 4.9, reviews: 58,
+    price: 1350, img: '6-newborn-box.webp', rating: 4.9, reviews: 58,
     short: 'بطانية تريكو ودبدوب وشبشب صغير للبيبي.',
     desc: 'بوكس هدايا المولود الجديد: بطانية تريكو ناعمة، دبدوب قطن، طقم شبشب تريكو، وكارت مباركة. بنغلّفه بشريطة بلون محايد ينفع ولد أو بنت.',
     contents: ['بطانية تريكو ٩٠×٧٠', 'دبدوب قطن ٢٠ سم', 'شبشب تريكو مقاس ٠–٦ شهور', 'كارت مباركة']
   },
   {
     id: 'birthday-box', name: 'بوكس عيد ميلاد مخصص', cat: 'boxes', occ: ['birthday'],
-    price: 990, img: 'birthday-box.webp', badge: 'جديد', badgeType: 'new', rating: 4.6, reviews: 29,
+    price: 990, img: '7-birthday-box.webp', badge: 'جديد', badgeType: 'new', rating: 4.6, reviews: 29,
     short: 'تورتة صغيرة وشمعات وبالونات، واسم صاحب العيد على الكارت.',
     desc: 'بنجهز البوكس على اسم صاحب العيد: تورتة صغيرة تكفي شخصين، شمعة، بالونات، وكونفيتي. قولنا الاسم وإحنا نكتبه على الكارت.',
     contents: ['تورتة صغيرة ٥٠٠ جم', 'شمعة رقمية', 'بالونات helium', 'كارت باسم صاحب العيد']
   },
   {
     id: 'mens-box', name: 'بوكس رجالي كلاسيك', cat: 'boxes', occ: ['birthday'],
-    price: 2200, img: 'mens-box.webp', badge: 'الأكثر طلباً', rating: 4.8, reviews: 36,
+    price: 2200, img: '8-mens-box.webp', badge: 'الأكثر طلباً', rating: 4.8, reviews: 36,
     short: 'ساعة ومحفظة جلد وقلم في بوكس واحد جاهز للإهداء.',
     desc: 'الهدية اللي بتنجح مع أي راجل: ساعة بحركة كوارتز، محفظة جلد طبيعي، وقلم معدني، كلهم في بوكس غامق مبطن. بنقدر نحفر الاسم على المحفظة مجاناً.',
     contents: ['ساعة كلاسيك بسوار ستانلس', 'محفظة جلد طبيعي', 'قلم معدني', 'بوكس مبطن + كارت']
   },
   {
     id: 'red-roses', name: 'باقة ٥٠ وردة جوري', cat: 'flowers', occ: ['wedding', 'romantic'],
-    price: 1600, old: 1850, img: 'red-roses.webp', badge: 'عرض', badgeType: 'sale', rating: 4.9, reviews: 132,
+    price: 1600, old: 1850, img: '9-red-roses.webp', badge: 'عرض', badgeType: 'sale', rating: 4.9, reviews: 132,
     short: 'ورد جوري هولندي ملفوف ورق كرافت مع كارت إهداء.',
     desc: 'باقة من ٥٠ وردة جوري حمرا، بتتلف ورق كرافت وفيونكة ساتان. الورد بيوصل طازة في نفس اليوم لو الأوردر قبل الساعة ٤ العصر جوه القاهرة والجيزة.',
     contents: ['٥٠ وردة جوري هولندي', 'تغليف كرافت + فيونكة ساتان', 'كارت إهداء', 'سبراي ماء للورد']
   },
   {
     id: 'chocolate-box', name: 'علبة شوكولاتة بلجيكي', cat: 'flowers', occ: ['romantic', 'wedding'],
-    price: 480, img: 'chocolate-box.webp', rating: 4.7, reviews: 96,
+    price: 480, img: '10-chocolate-box.webp', rating: 4.7, reviews: 96,
     short: '١٦ قطعة شوكولاتة بلجيكي بالبندق والكراميل.',
     desc: 'علبة ١٦ قطعة شوكولاتة بلجيكي، حشوات بندق وكراميل وفراولة، بتتحفظ في التلاجة. بتوصل في بوكس معزول عن الحرارة عشان توصل زي ما هي.',
     contents: ['١٦ قطعة مشكّلة', 'بوكس معزول حرارياً', 'كارت إهداء']
   },
   {
     id: 'oud-perfume', name: 'عطر عود ملكي ٥٠ مل', cat: 'perfumes', occ: ['wedding', 'birthday'],
-    price: 1850, img: 'oud-perfume.webp', badge: 'الأكثر مبيعاً', rating: 4.8, reviews: 67,
+    price: 1850, img: '11-oud-perfume.webp', badge: 'الأكثر مبيعاً', rating: 4.8, reviews: 67,
     short: 'عود كمبودي مع مسك أبيض، ثبات يعدّي اليوم كله.',
     desc: 'مزيج عود كمبودي ومسك أبيض وخشب الصندل، ثبات من ٨ لـ ١٠ ساعات وفوحان هادي. مناسب للاستخدام اليومي وللمناسبات.',
     contents: ['٥٠ مل أو دو بارفان', 'تركيز ٢٠٪', 'بوكس مخملي + كارت']
   },
   {
     id: 'mini-perfumes', name: 'طقم عطور مصغرة ٣ قطع', cat: 'perfumes', occ: ['birthday', 'romantic'],
-    price: 720, img: 'mini-perfumes.webp', rating: 4.5, reviews: 44,
+    price: 720, img: '12-mini-perfumes.webp', rating: 4.5, reviews: 44,
     short: 'تلات عطور ١٠ مل: عود، فانيليا ومسك — مناسب للسفر.',
     desc: 'طقم تلات عطور صغيرة في علبة كريم: عود، فانيليا ومسك. الحجم ١٠ مل للواحد ومسموح في شنطة السفر.',
     contents: ['٣ زجاجات ١٠ مل', 'علبة كريم مبطة', 'كارت إهداء']
   },
   {
     id: 'oud-set', name: 'طقم عود وبخور', cat: 'perfumes', occ: ['wedding'],
-    price: 1250, img: 'oud-set.webp', rating: 4.6, reviews: 31,
+    price: 1250, img: '13-oud-set.webp', rating: 4.6, reviews: 31,
     short: 'مبخرة نحاس وعلبة عود كمبودي، ريحة البيت تفضل أيام.',
     desc: 'طقم ضيافة: مبخرة نحاس بحجم متوسط وعلبة عود كمبودي ٥٠ جم. الريحة بتفضل في البيت والملابس لأيام، وبيتبعت في علبة جاهزة للإهداء.',
     contents: ['مبخرة نحاس', 'عود كمبودي ٥٠ جم', 'فحم سريع الاشتعال', 'علبة هدايا']
   },
   {
     id: 'name-necklace', name: 'سلسلة فضة بالاسم', cat: 'accessories', occ: ['romantic', 'birthday'],
-    price: 650, img: 'name-necklace.webp', badge: 'جديد', badgeType: 'new', rating: 4.7, reviews: 88,
+    price: 650, img: '14-name-necklace.webp', badge: 'جديد', badgeType: 'new', rating: 4.7, reviews: 88,
     short: 'فضة ٩٢٥ بحرف أو اسم بالعربي، بنحفرها قبل الشحن.',
     desc: 'سلسلة فضة ٩٢٥ بحرف أو اسم بالعربي، بتتحفر بالليزر وبتوصلك في علبة مخملية. بنأكد معاك الاسم على واتساب قبل الحفر.',
     contents: ['سلسلة فضة ٩٢٥ + دلاية مدورة', 'حفر الاسم أو الحرف', 'علبة مخملية', 'ضمان سنة على الفضة']
   },
   {
     id: 'classic-watch', name: 'ساعة يد كلاسيك', cat: 'accessories', occ: ['birthday'],
-    price: 1400, img: 'classic-watch.webp', rating: 4.6, reviews: 52,
+    price: 1400, img: '15-classic-watch.webp', rating: 4.6, reviews: 52,
     short: 'ساعة كوارتز بسوار جلد طبيعي، هدية رجالية آمنة.',
     desc: 'ساعة بحركة كوارتز وسوار جلد طبيعي بلون بني، مقاومة للرشاش. بتيجي في بوكس مع كارت ضمان سنة على الماكينة.',
     contents: ['ساعة ٤٠ مم', 'سوار جلد طبيعي', 'بوكس هدايا', 'ضمان سنة']
   },
   {
     id: 'leather-wallet', name: 'محفظة جلد طبيعي', cat: 'accessories', occ: ['birthday'],
-    price: 550, img: 'leather-wallet.webp', rating: 4.5, reviews: 39,
+    price: 550, img: '16-leather-wallet.webp', rating: 4.5, reviews: 39,
     short: 'جلد بقري بـ ٨ جيوب كروت، ونقدر نطبع الاسم عليها.',
     desc: 'محفظة جلد بقري طبيعي بـ ٨ جيوب كروت وجيب للأوراق، بنطبع الاسم أو الحرف على الوش بالحرارة من غير أي مقابل.',
     contents: ['جلد بقري طبيعي', '٨ جيوب كروت', 'طباعة الاسم مجاناً', 'بوكس هدايا']
   },
   {
     id: 'candle-vase', name: 'فازة سيراميك مع شمعة', cat: 'decor', occ: ['newborn', 'romantic'],
-    price: 780, img: 'candle-vase.webp', rating: 4.7, reviews: 63,
+    price: 780, img: '17-candle-vase.webp', rating: 4.7, reviews: 63,
     short: 'فازة بلون البيج مع ورد مجفف وشمعة معطرة.',
     desc: 'طقم لتزيين التربيزة: فازة سيراميك مصنوعة بإيد مصرية، ورد مجفف بيدوم سنة، وشمعة معطرة بريحة خشب الصندل.',
     contents: ['فازة سيراميك ٢٠ سم', 'بوكيه بامباس مجفف', 'شمعة معطرة ١٥٠ جم']
   },
   {
     id: 'wall-art', name: 'لوحة ديكور مينيمال', cat: 'decor', occ: ['wedding'],
-    price: 1100, img: 'wall-art.webp', rating: 4.6, reviews: 27,
+    price: 1100, img: '18-wall-art.webp', rating: 4.6, reviews: 27,
     short: 'لوحة مطبوعة بجودة عالية في برواز خشب زان ٥٠×٧٠.',
     desc: 'لوحة بألوان ترابية في برواز خشب زان طبيعي، الطباعة على كانفس ٣٢٠ جم. بتتبعت مغلفة ومبطنة عشان توصل من غير خدش.',
     contents: ['كانفس ٥٠×٧٠ سم', 'برواز خشب زان', 'تغليف مبطن', 'مسمار تعليق']
   },
   {
     id: 'ceramic-mugs', name: 'طقم أكواب سيراميك ٣ قطع', cat: 'decor', occ: ['newborn'],
-    price: 420, img: 'ceramic-mugs.webp', rating: 4.4, reviews: 34,
+    price: 420, img: '19-ceramic-mugs.webp', rating: 4.4, reviews: 34,
     short: '٣ أكواب سيراميك مات بألوان ترابية للمطبخ.',
     desc: 'طقم ٣ أكواب سيراميك بلمسة مات وألوان ترابية، مناسب للميكروويف وغسالة الأطباق. بيتغلف بعلبة كرتون مقسمة عشان يوصل سليم.',
     contents: ['٣ أكواب ٣٠٠ مل', 'سيراميك مات', 'آمن في الميكروويف', 'علبة مقسمة']
@@ -285,7 +285,7 @@ function viewHome() {
       '</div>' +
     '</div>' +
     '<div class="hero-media">' +
-      '<img src="hero.webp" alt="بوكس هدايا مغلف بشريطة ساتان" width="1100" height="1375" fetchpriority="high">' +
+      '<img src="20-hero.webp" alt="بوكس هدايا مغلف بشريطة ساتان" width="1100" height="1375" fetchpriority="high">' +
       '<div class="hero-badge"><span class="dot"></span><span>بنجهز الأوردرات لحد ٤ العصر<small>وتوصلك في نفس اليوم</small></span></div>' +
     '</div>' +
   '</div></div></section>' +
