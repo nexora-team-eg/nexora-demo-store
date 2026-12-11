@@ -3,481 +3,143 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>نكسورا ستور | متجر تجريبي</title>
-<meta name="description" content="متجر إلكتروني تجريبي من نكسورا: كتالوج، سلة، طلب على واتساب، أكواد خصم، لوحة تحكم وفواتير.">
-<meta name="theme-color" content="#6d28d9">
+<title>لمسة فرح | بوكسات هدايا وورود وشوكولاتة — توصيل القاهرة والجيزة</title>
+<meta name="description" content="لمسة فرح: بوكسات هدايا وورد وشوكولاتة وعطور وديكور، بنجهزها ونغلفها ونوصلها لباب البيت في القاهرة والجيزة خلال 24–48 ساعة. الدفع عند الاستلام.">
+<meta name="theme-color" content="#8C3B2E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="لمسة فرح | هدايا بتوصل من القلب">
+<meta property="og:description" content="بوكسات هدايا وورد وشوكولاتة وعطور، تغليف مجاني وكارت إهداء، وتوصيل لكل القاهرة والجيزة.">
+<meta property="og:image" content="20-hero.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%238C3B2E'/%3E%3Cg fill='none' stroke='%23fff' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='7' y='13' width='18' height='12' rx='2'/%3E%3Cpath d='M7 17h18M16 13v12'/%3E%3Cpath d='M16 13s-2.4-5.6-4.8-4.2C9.2 10 11.6 13 16 13zM16 13s2.4-5.6 4.8-4.2C22.8 10 20.4 13 16 13z'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#f6f5fb;--card:#fff;--tx:#1b1b2f;--mu:#6b6b85;--br:#e6e4f2;--p:#6d28d9;--p2:#ec4899;--ok:#059669;--warn:#d97706;--bad:#dc2626;--sh:0 8px 30px rgba(60,30,120,.10);--r:18px}
-body.dark{--bg:#0f0f1a;--card:#1a1a2b;--tx:#f1f0fa;--mu:#a09fba;--br:#2b2b42;--sh:0 8px 30px rgba(0,0,0,.4)}
-*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
-html{scroll-behavior:smooth}
-body{font-family:Cairo,system-ui,"Segoe UI",Tahoma,sans-serif;background:var(--bg);color:var(--tx);line-height:1.6;font-size:15px;min-height:100vh}
-button,input,select,textarea{font:inherit;color:inherit}
-button{cursor:pointer;border:0;background:none}
-a{color:inherit;text-decoration:none}
-.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
-.grad{background:linear-gradient(135deg,var(--p),var(--p2))}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 20px;border-radius:14px;font-weight:700;transition:.2s;white-space:nowrap}
-.btn.pri{background:linear-gradient(135deg,var(--p),var(--p2));color:#fff;box-shadow:0 6px 18px rgba(109,40,217,.35)}
-.btn.pri:hover{transform:translateY(-2px)}
-.btn.sec{background:var(--card);border:1px solid var(--br)}
-.btn.wa{background:#25d366;color:#fff}
-.btn.sm{padding:6px 12px;border-radius:10px;font-size:13px}
-.btn.bad{background:rgba(220,38,38,.1);color:var(--bad)}
-.btn:disabled{opacity:.5;cursor:not-allowed}
-.demo{background:#1b1b2f;color:#fff;text-align:center;font-size:13px;padding:6px 10px}
-.demo a{color:#f9a8d4;font-weight:700}
-header.top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--card) 88%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--br)}
-.hrow{display:flex;align-items:center;gap:12px;height:64px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px}
-.logo i{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;color:#fff;font-style:normal;font-size:20px}
-.search{flex:1;position:relative;max-width:520px;margin-inline:auto}
-.search input{width:100%;padding:10px 42px 10px 14px;border-radius:14px;border:1px solid var(--br);background:var(--bg);outline:0}
-.search input:focus{border-color:var(--p)}
-.search span{position:absolute;right:14px;top:9px;opacity:.6}
-.ic{position:relative;width:42px;height:42px;border-radius:14px;display:grid;place-items:center;background:var(--bg);border:1px solid var(--br);font-size:18px}
-.ic b{position:absolute;top:-6px;left:-6px;background:var(--p2);color:#fff;font-size:11px;min-width:19px;height:19px;border-radius:10px;display:grid;place-items:center;padding:0 4px}
-.hero{margin:20px 0;border-radius:28px;padding:44px 34px;color:#fff;position:relative;overflow:hidden;background:linear-gradient(135deg,#4c1d95,#6d28d9 50%,#ec4899)}
-.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.1)}
-.hero:before{width:320px;height:320px;left:-80px;top:-100px}
-.hero:after{width:220px;height:220px;left:120px;bottom:-110px}
-.hero h1{font-size:clamp(26px,5vw,44px);line-height:1.25;font-weight:800;max-width:560px;position:relative}
-.hero p{margin:12px 0 22px;max-width:480px;opacity:.92;position:relative}
-.hero .btn{position:relative}
-.hero .big{position:absolute;left:30px;bottom:10px;font-size:130px;opacity:.9;filter:drop-shadow(0 10px 20px rgba(0,0,0,.25))}
-.perks{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:22px}
-.perk{background:var(--card);border:1px solid var(--br);border-radius:16px;padding:14px;display:flex;gap:12px;align-items:center}
-.perk i{font-style:normal;font-size:26px}
-.perk b{display:block;font-size:14px}.perk small{color:var(--mu)}
-.cats{display:flex;gap:10px;overflow-x:auto;padding:4px 2px 12px;scrollbar-width:none}
-.cats::-webkit-scrollbar{display:none}
-.chip{padding:9px 18px;border-radius:999px;background:var(--card);border:1px solid var(--br);font-weight:600;white-space:nowrap;transition:.2s}
-.chip.on{background:linear-gradient(135deg,var(--p),var(--p2));color:#fff;border-color:transparent}
-.bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:6px 0 14px;flex-wrap:wrap}
-.bar h2{font-size:22px}
-select.sel{padding:9px 12px;border-radius:12px;border:1px solid var(--br);background:var(--card)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px;margin-bottom:40px}
-.pc{background:var(--card);border:1px solid var(--br);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:.25s;position:relative}
-.pc:hover{transform:translateY(-5px);box-shadow:var(--sh)}
-.pimg{aspect-ratio:1/0.92;display:grid;place-items:center;font-size:78px;position:relative;cursor:pointer}
-.pimg span{filter:drop-shadow(0 8px 12px rgba(0,0,0,.2));transition:.3s}
-.pc:hover .pimg span{transform:scale(1.12) rotate(-4deg)}
-.tag{position:absolute;top:10px;right:10px;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;background:#fff;color:var(--p)}
-.tag.off{background:var(--bad);color:#fff}.tag.out{background:#444;color:#fff}
-.fav{position:absolute;top:8px;left:8px;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.9);display:grid;place-items:center;font-size:16px;color:#999}
-.fav.on{color:var(--p2)}
-.pb{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
-.pb small{color:var(--mu)}
-.pb h3{font-size:15px;font-weight:700;cursor:pointer}
-.stars{color:#f59e0b;font-size:13px;letter-spacing:1px}.stars em{color:var(--mu);font-style:normal;letter-spacing:0;margin-right:4px}
-.price{display:flex;align-items:baseline;gap:8px;margin-top:auto;padding-top:6px}
-.price b{font-size:18px;color:var(--p)}.price s{color:var(--mu);font-size:13px}
-.pb .btn{margin-top:8px;width:100%}
-.empty{text-align:center;padding:50px 10px;color:var(--mu);grid-column:1/-1}
-.ov{position:fixed;inset:0;background:rgba(10,8,25,.55);z-index:50;opacity:0;pointer-events:none;transition:.25s;backdrop-filter:blur(3px)}
-.ov.on{opacity:1;pointer-events:auto}
-.drawer{position:fixed;top:0;bottom:0;left:0;width:min(420px,100%);background:var(--card);z-index:60;transform:translateX(-102%);transition:.3s;display:flex;flex-direction:column;box-shadow:var(--sh)}
-.drawer.on{transform:none}
-.dh{display:flex;justify-content:space-between;align-items:center;padding:16px 18px;border-bottom:1px solid var(--br);font-weight:800;font-size:18px}
-.db{flex:1;overflow:auto;padding:14px 18px}
-.df{padding:14px 18px;border-top:1px solid var(--br);display:flex;flex-direction:column;gap:8px}
-.ci{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px dashed var(--br)}
-.ci .t{width:56px;height:56px;border-radius:14px;display:grid;place-items:center;font-size:30px;flex:none}
-.ci .i{flex:1;min-width:0}.ci .i b{display:block;font-size:14px}
-.qty{display:inline-flex;align-items:center;gap:8px;margin-top:4px}
-.qty button{width:28px;height:28px;border-radius:9px;border:1px solid var(--br);font-weight:800}
-.row{display:flex;justify-content:space-between;gap:8px}
-.row.tot{font-size:18px;font-weight:800}
-.inp{width:100%;padding:11px 13px;border-radius:12px;border:1px solid var(--br);background:var(--bg);outline:0}
-.inp:focus{border-color:var(--p)}
-.cp{display:flex;gap:8px}
-.msg{font-size:13px}.msg.ok{color:var(--ok)}.msg.bad{color:var(--bad)}
-.modal{position:fixed;inset:0;z-index:70;display:none;align-items:center;justify-content:center;padding:14px}
-.modal.on{display:flex}
-.mbox{background:var(--card);border-radius:24px;width:min(860px,100%);max-height:92vh;overflow:auto;position:relative;box-shadow:var(--sh)}
-.mx{position:absolute;top:12px;left:12px;width:38px;height:38px;border-radius:50%;background:var(--bg);z-index:2;font-size:18px}
-.mgrid{display:grid;grid-template-columns:1fr 1.1fr}
-.mimg{display:grid;place-items:center;font-size:150px;min-height:300px}
-.minfo{padding:26px;display:flex;flex-direction:column;gap:10px}
-.minfo h2{font-size:24px}
-.rv{border-top:1px solid var(--br);padding:10px 0}.rv small{color:var(--mu)}
-.stk{font-size:13px;font-weight:700}
-.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,90px);background:#1b1b2f;color:#fff;padding:12px 20px;border-radius:14px;z-index:99;transition:.3s;font-weight:600;max-width:92vw}
-.toast.on{transform:translate(-50%,0)}
-footer{background:var(--card);border-top:1px solid var(--br);padding:30px 0 90px;color:var(--mu);margin-top:20px;text-align:center}
-footer b{color:var(--tx)}
-.fab{position:fixed;bottom:18px;right:16px;z-index:25;width:56px;height:56px;border-radius:50%;background:#25d366;color:#fff;font-size:28px;display:grid;place-items:center;box-shadow:0 8px 22px rgba(37,211,102,.5)}
-/* admin */
-.adm{display:grid;grid-template-columns:230px 1fr;min-height:100vh}
-.side{background:#17142b;color:#e8e6f7;padding:18px 12px;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:6px}
-.side .logo{color:#fff;padding:4px 8px 16px}
-.side button,.side a{display:flex;gap:10px;align-items:center;padding:11px 12px;border-radius:12px;text-align:right;width:100%;font-weight:600;color:#c9c6e6}
-.side .on,.side button:hover,.side a:hover{background:rgba(255,255,255,.1);color:#fff}
-.main{padding:22px;min-width:0}
-.main h1{font-size:24px;margin-bottom:16px}
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-bottom:18px}
-.kpi{background:var(--card);border:1px solid var(--br);border-radius:var(--r);padding:16px}
-.kpi small{color:var(--mu)}.kpi b{display:block;font-size:26px;margin-top:2px}
-.kpi i{float:left;font-style:normal;font-size:26px}
-.panel{background:var(--card);border:1px solid var(--br);border-radius:var(--r);padding:16px;margin-bottom:18px;overflow:auto}
-.panel h3{margin-bottom:12px}
-.two{display:grid;grid-template-columns:1.4fr 1fr;gap:16px}
-table{width:100%;border-collapse:collapse;font-size:14px}
-th,td{padding:10px 8px;text-align:right;border-bottom:1px solid var(--br);white-space:nowrap}
-th{color:var(--mu);font-weight:600;font-size:13px}
-.st{padding:3px 11px;border-radius:999px;font-size:12px;font-weight:700;display:inline-block}
-.st.new{background:#dbeafe;color:#1d4ed8}.st.prep{background:#fef3c7;color:#b45309}.st.ship{background:#ede9fe;color:#6d28d9}.st.done{background:#d1fae5;color:#047857}.st.cancel{background:#fee2e2;color:#b91c1c}
-.chart{display:flex;align-items:flex-end;gap:10px;height:170px;padding-top:10px}
-.chart div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;font-size:11px;color:var(--mu);gap:4px}
-.chart i{display:block;width:100%;border-radius:8px 8px 0 0;background:linear-gradient(180deg,var(--p2),var(--p));min-height:4px}
-.fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
-.fg label{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--mu)}
-.mnav{display:none}
-.inv{background:#fff;color:#111;padding:30px;border-radius:14px}
-.inv h2{font-size:26px}.inv table{margin:16px 0}.inv th,.inv td{border-color:#ddd}
-.inv .hd{display:flex;justify-content:space-between;gap:10px;border-bottom:3px solid var(--p);padding-bottom:12px;flex-wrap:wrap}
-.login{max-width:380px;margin:12vh auto;text-align:center;background:var(--card);padding:30px;border-radius:24px;border:1px solid var(--br);box-shadow:var(--sh)}
-@media(max-width:860px){
-.mgrid{grid-template-columns:1fr}.mimg{min-height:200px;font-size:110px}
-.hero{padding:30px 22px}.hero .big{display:none}.perks{grid-template-columns:1fr 1fr}.perk{flex-direction:column;text-align:center;gap:4px;padding:12px 8px}
-.adm{display:block}.side{display:none}
-.main{padding:14px 12px 84px}
-.mnav{display:flex;position:fixed;bottom:0;right:0;left:0;background:#17142b;z-index:40;padding:6px;justify-content:space-around}
-.mnav button{color:#c9c6e6;font-size:11px;display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 8px;border-radius:10px}
-.mnav .on{color:#fff;background:rgba(255,255,255,.12)}
-.two{grid-template-columns:1fr}
-.grid{grid-template-columns:repeat(2,1fr);gap:10px}
-.pimg{font-size:60px}
-.search{display:none}.search.show{display:block;position:absolute;top:64px;right:12px;left:12px;max-width:none}
-.logo span.nm{font-size:17px}
-}
-@media(min-width:861px){.sbtn{display:none}}
-@media print{body *{visibility:hidden}.invp,.invp *{visibility:visible}.invp{position:absolute;inset:0;background:#fff}.noprint{display:none!important}}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>.menu-btn{display:grid}@media(min-width:860px){.menu-btn{display:none}}</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Store","name":"لمسة فرح","description":"متجر هدايا: بوكسات، ورد وشوكولاتة، عطور، إكسسوارات وديكور. توصيل القاهرة والجيزة.","telephone":"+201124675297","email":"nexorateam782@gmail.com","areaServed":["القاهرة","الجيزة"],"currenciesAccepted":"EGP","paymentAccepted":"الدفع عند الاستلام، إنستاباي","openingHours":"Mo-Su 10:00-21:00"}
+</script>
 </head>
 <body>
-<div id="app"></div>
-<div class="toast" id="toast"></div>
-<script>
-"use strict";
-/* ============ DATA ============ */
-const KEY="nexora_demo_v1";
-const CATS=[["all","الكل","✨"],["fashion","أزياء","👗"],["perfume","عطور","🌸"],["acc","إكسسوارات","💍"],["sweet","حلويات","🍰"],["home","ديكور","🪴"],["tech","إلكترونيات","🎧"]];
-const GOV={"القاهرة":50,"الجيزة":50,"الإسكندرية":65,"الدلتا":70,"الصعيد":90};
-function seed(){
-  const P=(id,n,c,p,old,st,e,h,d)=>({id,name:n,cat:c,price:p,old:old||0,stock:st,emoji:e,hue:h,desc:d,sold:Math.floor(Math.random()*90)+10});
-  const products=[
-    P(1,"عباية سوداء مطرزة","fashion",1450,1800,12,"🥻",270,"عباية كريب فاخرة بتطريز يدوي على الأكمام، مقاسات من S لـ XXL."),
-    P(2,"فستان سهرة ساتان","fashion",2100,0,5,"👗",330,"فستان ساتان بقصة أنيقة، مناسب للمناسبات."),
-    P(3,"طقم كاجوال قطن","fashion",690,850,30,"👕",200,"طقم قطن 100% مريح للاستخدام اليومي."),
-    P(4,"حقيبة جلد طبيعي","acc",1250,0,9,"👜",25,"حقيبة جلد طبيعي بتصميم عملي وخامة تدوم."),
-    P(5,"عطر عود ملكي 100مل","perfume",980,1200,20,"🧴",40,"عطر شرقي ثابت بنوتة العود والعنبر."),
-    P(6,"عطر زهور الربيع 50مل","perfume",520,0,25,"🌸",320,"عطر ناعم بنوتات الياسمين والفانيليا."),
-    P(7,"بخور مجموعة هدايا","perfume",340,0,0,"🪔",30,"مجموعة بخور فاخرة في علبة هدايا."),
-    P(8,"سوار ذهبي ناعم","acc",450,590,40,"📿",45,"سوار مطلي ذهب عيار 18 مقاوم للتغير."),
-    P(9,"خاتم فضة مع فص","acc",380,0,18,"💍",210,"فضة إيطالي 925 بتصميم عصري."),
-    P(10,"ساعة يد كلاسيك","acc",1590,1990,7,"⌚",220,"ساعة بسوار جلد ومقاومة للرذاذ."),
-    P(11,"تورتة شوكولاتة 8 قطع","sweet",320,0,15,"🍰",20,"تورتة شوكولاتة بلجيكية طازجة على الطلب."),
-    P(12,"بوكس كوكيز 12 قطعة","sweet",240,290,35,"🍪",35,"كوكيز مقرمشة بنكهات متنوعة."),
-    P(13,"كب كيك مشكل 6","sweet",180,0,50,"🧁",335,"6 قطع بكريمة وتزيين مختلف."),
-    P(14,"نبتة ديكور مع أصيص","home",260,0,22,"🪴",140,"نبتة داخلية سهلة العناية مع أصيص سيراميك."),
-    P(15,"مج سيراميك مطبوع","home",120,150,60,"☕",15,"مج 350مل يتحمل غسالة الأطباق."),
-    P(16,"شمعة معطرة فانيليا","home",210,0,28,"🕯️",50,"شمعة صويا تحترق حتى 40 ساعة."),
-    P(17,"سماعة بلوتوث لاسلكية","tech",1150,1450,14,"🎧",230,"عزل ضوضاء وبطارية 30 ساعة."),
-    P(18,"باور بانك 20000mAh","tech",640,0,26,"🔋",160,"شحن سريع ومنفذين USB."),
-    P(19,"إضاءة LED ذكية","tech",390,490,33,"💡",55,"تتحكم فيها من الموبايل بألوان متعددة."),
-    P(20,"حافظة موبايل مميزة","tech",150,0,80,"📱",190,"حماية كاملة وتصميم نحيف.")
-  ];
-  const names=["أحمد سمير","منى عادل","ياسمين طارق","كريم حسن","سارة محمود","هبة علي","محمد خالد","نور الدين","ريم عمرو","عمر فاروق","دعاء صلاح","إيمان رضا"];
-  const gv=Object.keys(GOV),stt=["new","prep","ship","done","done","done","cancel"];
-  const orders=[];const now=Date.now();
-  for(let i=0;i<14;i++){
-    const n=1+(i%3),items=[];
-    for(let k=0;k<n;k++){const p=products[(i*3+k*5)%products.length];items.push({id:p.id,name:p.name,price:p.price,qty:1+((i+k)%2),emoji:p.emoji,hue:p.hue})}
-    const sub=items.reduce((a,b)=>a+b.price*b.qty,0),g=gv[i%gv.length],ship=GOV[g];
-    orders.push({no:1001+i,date:now-(14-i)*26*3600e3-i*77777,name:names[i%names.length],phone:"010"+String(10000000+i*7654321).slice(0,8),gov:g,addr:"شارع "+(10+i)+"، حي النزهة",items,sub,disc:i%4===0?Math.round(sub*0.1):0,code:i%4===0?"NEXORA10":"",ship,total:0,status:stt[i%stt.length],pay:i%2?"cod":"wa"});
-    const o=orders[i];o.total=o.sub-o.disc+o.ship;
-  }
-  const reviews=[
-    {pid:1,name:"منى عادل",r:5,t:"الخامة تحفة والتطريز شغل إيد حقيقي.",d:now-9e8,ok:1},
-    {pid:1,name:"هبة علي",r:4,t:"جميلة جدا والمقاس مظبوط، الشحن اتأخر يوم.",d:now-7e8,ok:1},
-    {pid:5,name:"كريم حسن",r:5,t:"ثبات ممتاز، الريحة فخمة.",d:now-6e8,ok:1},
-    {pid:5,name:"أحمد سمير",r:5,t:"أحسن عود جربته بالسعر ده.",d:now-5e8,ok:1},
-    {pid:11,name:"ياسمين طارق",r:5,t:"التورتة وصلت طازجة والطعم خرافي.",d:now-4e8,ok:1},
-    {pid:17,name:"محمد خالد",r:4,t:"صوت نضيف وعزل كويس.",d:now-3e8,ok:1},
-    {pid:10,name:"عمر فاروق",r:5,t:"شكلها شيك جدا على الإيد.",d:now-2e8,ok:1},
-    {pid:12,name:"سارة محمود",r:4,t:"كوكيز لذيذة، يا ريت علبة أكبر.",d:now-1e8,ok:0}
-  ];
-  const coupons=[
-    {code:"NEXORA10",type:"pct",val:10,min:0,on:true,used:5},
-    {code:"WELCOME50",type:"fix",val:50,min:300,on:true,used:3},
-    {code:"VIP20",type:"pct",val:20,min:1000,on:true,used:1},
-    {code:"EXPIRED",type:"pct",val:30,min:0,on:false,used:0}
-  ];
-  return {products,orders,reviews,coupons,settings:{name:"نكسورا ستور",wa:"201124675297",tag:"متجرك الأونلاين، شغال من أول يوم"},nextId:21,nextNo:1015};
-}
-let S;try{S=JSON.parse(localStorage.getItem(KEY))}catch(e){}
-if(!S||!S.products)S=seed();
-let cart=[];try{cart=JSON.parse(localStorage.getItem(KEY+"_c"))||[]}catch(e){}
-let fav=[];try{fav=JSON.parse(localStorage.getItem(KEY+"_f"))||[]}catch(e){}
-let applied=null;
-const U={cat:"all",q:"",sort:"pop",tab:"dash",adminOK:sessionStorage.getItem("nx_adm")==="1",dark:localStorage.getItem("nx_dark")==="1",orderFilter:"all"};
-function save(){localStorage.setItem(KEY,JSON.stringify(S));localStorage.setItem(KEY+"_c",JSON.stringify(cart));localStorage.setItem(KEY+"_f",JSON.stringify(fav))}
-/* ============ HELPERS ============ */
-const $=s=>document.querySelector(s);
-const fmt=n=>Number(n).toLocaleString("ar-EG")+" ج.م";
-const num=n=>Number(n).toLocaleString("ar-EG");
-const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const grad=h=>`linear-gradient(135deg,hsl(${h} 85% 90%),hsl(${(h+40)%360} 80% 78%))`;
-const ST={new:"جديد",prep:"قيد التجهيز",ship:"في الشحن",done:"تم التسليم",cancel:"ملغي"};
-const dt=t=>new Date(t).toLocaleDateString("ar-EG",{day:"numeric",month:"short"});
-function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove("on"),2400)}
-function rating(pid){const r=S.reviews.filter(x=>x.pid===pid&&x.ok);if(!r.length)return{a:0,n:0};return{a:r.reduce((s,x)=>s+x.r,0)/r.length,n:r.length}}
-function stars(a){const f=Math.round(a);return "★".repeat(f)+"☆".repeat(5-f)}
-function cartTotals(){
-  const sub=cart.reduce((s,i)=>{const p=S.products.find(x=>x.id===i.id);return s+(p?p.price*i.qty:0)},0);
-  let disc=0;
-  if(applied){const c=S.coupons.find(x=>x.code===applied);if(c&&c.on&&sub>=c.min)disc=c.type==="pct"?Math.round(sub*c.val/100):Math.min(c.val,sub);else applied=null}
-  return{sub,disc,after:sub-disc}
-}
-function theme(){document.body.classList.toggle("dark",U.dark);localStorage.setItem("nx_dark",U.dark?"1":"0")}
-/* ============ ROUTER ============ */
-function route(){
-  theme();
-  if(location.hash.startsWith("#/admin"))return renderAdmin();
-  renderStore();
-}
-window.addEventListener("hashchange",()=>{window.scrollTo(0,0);route()});
-/* ============ STORE ============ */
-function visible(){
-  let l=S.products.filter(p=>(U.cat==="all"||p.cat===U.cat)&&(!U.q||(p.name+p.desc).includes(U.q)));
-  if(U.sort==="lo")l.sort((a,b)=>a.price-b.price);else if(U.sort==="hi")l.sort((a,b)=>b.price-a.price);else if(U.sort==="rate")l.sort((a,b)=>rating(b.id).a-rating(a.id).a);else l.sort((a,b)=>b.sold-a.sold);
-  return l;
-}
-function card(p){
-  const r=rating(p.id),off=p.old?Math.round((1-p.price/p.old)*100):0;
-  return `<div class="pc"><div class="pimg" style="background:${grad(p.hue)}" onclick="openP(${p.id})"><span>${p.emoji}</span>
-  ${p.stock<=0?'<b class="tag out">نفدت الكمية</b>':off?`<b class="tag off">خصم ${num(off)}%</b>`:p.sold>85?'<b class="tag">الأكثر مبيعاً</b>':""}
-  <button class="fav ${fav.includes(p.id)?"on":""}" onclick="event.stopPropagation();toggleFav(${p.id})" aria-label="مفضلة">${fav.includes(p.id)?"♥":"♡"}</button></div>
-  <div class="pb"><small>${esc(CATS.find(c=>c[0]===p.cat)[1])}</small><h3 onclick="openP(${p.id})">${esc(p.name)}</h3>
-  <div class="stars">${r.n?stars(r.a):"☆☆☆☆☆"}<em>(${num(r.n)})</em></div>
-  <div class="price"><b>${fmt(p.price)}</b>${p.old?`<s>${fmt(p.old)}</s>`:""}</div>
-  <button class="btn pri" ${p.stock<=0?"disabled":""} onclick="addCart(${p.id})">${p.stock<=0?"غير متوفر":"أضف للسلة 🛒"}</button></div></div>`;
-}
-function renderStore(){
-  const l=visible(),n=cart.reduce((s,i)=>s+i.qty,0);
-  $("#app").innerHTML=`
-  <div class="demo">🎯 ده متجر تجريبي من <b>نكسورا</b> لعرض الإمكانيات، البيانات والمنتجات وهمية. <a href="#/admin">جرّب لوحة التحكم ←</a></div>
-  <header class="top"><div class="wrap hrow">
-    <a class="logo" href="#/"><i class="grad">🛍️</i><span class="nm">${esc(S.settings.name)}</span></a>
-    <div class="search" id="sbox"><span>🔍</span><input id="q" placeholder="ابحث عن منتج..." value="${esc(U.q)}" oninput="U.q=this.value;gridOnly()"></div>
-    <div style="flex:1" class="sbtn"></div>
-    <button class="ic sbtn" onclick="$('#sbox').classList.toggle('show');$('#q').focus()" aria-label="بحث">🔍</button>
-    <button class="ic" onclick="U.dark=!U.dark;theme()" aria-label="الوضع">${U.dark?"☀️":"🌙"}</button>
-    <button class="ic" onclick="openCart()" aria-label="السلة">🛒${n?`<b>${num(n)}</b>`:""}</button>
-  </div></header>
-  <main class="wrap">
-    <section class="hero"><h1>${esc(S.settings.tag)}</h1><p>اختار منتجاتك، ضيفها للسلة، وابعت الطلب على واتساب في ضغطة. الأوردر بيوصلك مرتب وجاهز.</p>
-      <button class="btn" style="background:#fff;color:var(--p)" onclick="document.getElementById('shop').scrollIntoView()">تسوّق دلوقتي ←</button><div class="big">🛍️</div></section>
-    <section class="perks">
-      <div class="perk"><i>💬</i><div><b>الطلب على واتساب</b><small>من غير تسجيل</small></div></div>
-      <div class="perk"><i>🚚</i><div><b>شحن لكل المحافظات</b><small>تتبع حالة الطلب</small></div></div>
-      <div class="perk"><i>🎁</i><div><b>أكواد خصم</b><small>جرّب NEXORA10</small></div></div>
-      <div class="perk"><i>⭐</i><div><b>تقييمات حقيقية</b><small>من العملاء</small></div></div>
-    </section>
-    <div id="shop" class="cats">${CATS.map(c=>`<button class="chip ${U.cat===c[0]?"on":""}" onclick="U.cat='${c[0]}';renderStore();document.getElementById('shop').scrollIntoView()">${c[2]} ${c[1]}</button>`).join("")}</div>
-    <div class="bar"><h2 id="cnt"></h2>
-      <select class="sel" onchange="U.sort=this.value;gridOnly()"><option value="pop" ${U.sort==="pop"?"selected":""}>الأكثر مبيعاً</option><option value="rate" ${U.sort==="rate"?"selected":""}>الأعلى تقييماً</option><option value="lo" ${U.sort==="lo"?"selected":""}>السعر: الأقل</option><option value="hi" ${U.sort==="hi"?"selected":""}>السعر: الأعلى</option></select></div>
-    <div class="grid" id="grid"></div>
-  </main>
-  <footer><div class="wrap"><b>${esc(S.settings.name)}</b> متجر تجريبي صنعته <b>نكسورا</b> 💜<br>عايز متجر زي ده باسمك؟ كلمنا على واتساب.</div></footer>
-  <a class="fab" href="${waLink("أهلاً، شفت المتجر التجريبي وعايز أعرف تفاصيل أكتر.")}" target="_blank" rel="noopener" aria-label="واتساب">💬</a>
-  <div class="ov" id="ov" onclick="closeAll()"></div>
-  <aside class="drawer" id="drawer"></aside>
-  <div class="modal" id="modal"></div>`;
-  gridOnly();
-}
-function gridOnly(){
-  const l=visible();$("#grid").innerHTML=l.length?l.map(card).join(""):`<div class="empty"><div style="font-size:50px">🔎</div>مفيش منتجات مطابقة للبحث</div>`;
-  $("#cnt").textContent=(U.cat==="all"?"كل المنتجات":CATS.find(c=>c[0]===U.cat)[1])+" ("+num(l.length)+")";
-}
-function waLink(t){const n=String(S.settings.wa||"").replace(/\D/g,"");return "https://wa.me/"+n+"?text="+encodeURIComponent(t)}
-function toggleFav(id){const i=fav.indexOf(id);if(i<0){fav.push(id);toast("اتضاف للمفضلة ♥")}else fav.splice(i,1);save();gridOnly()}
-function addCart(id,q){
-  const p=S.products.find(x=>x.id===id);if(!p||p.stock<=0)return;
-  const it=cart.find(x=>x.id===id);const want=(it?it.qty:0)+(q||1);
-  if(want>p.stock){toast("المتاح بس "+num(p.stock)+" قطعة");return}
-  if(it)it.qty=want;else cart.push({id,qty:q||1});
-  save();toast("اتضافت للسلة 🛒");updBadge();
-}
-function updBadge(){const n=cart.reduce((s,i)=>s+i.qty,0);const b=document.querySelectorAll(".ic")[2];if(b)b.innerHTML="🛒"+(n?`<b>${num(n)}</b>`:"")}
-function closeAll(){$("#ov").classList.remove("on");$("#drawer").classList.remove("on");$("#modal").classList.remove("on")}
-/* product modal */
-function openP(id){
-  const p=S.products.find(x=>x.id===id),r=rating(id),rv=S.reviews.filter(x=>x.pid===id&&x.ok);
-  const rel=S.products.filter(x=>x.cat===p.cat&&x.id!==id).slice(0,3);
-  $("#modal").innerHTML=`<div class="mbox"><button class="mx" onclick="closeAll()">✕</button><div class="mgrid">
-  <div class="mimg" style="background:${grad(p.hue)}"><span>${p.emoji}</span></div>
-  <div class="minfo"><small style="color:var(--mu)">${esc(CATS.find(c=>c[0]===p.cat)[1])}</small><h2>${esc(p.name)}</h2>
-  <div class="stars">${r.n?stars(r.a):"☆☆☆☆☆"}<em>${r.n?num(r.a.toFixed(1))+" من "+num(r.n)+" تقييم":"لسه مفيش تقييمات"}</em></div>
-  <div class="price"><b style="font-size:26px">${fmt(p.price)}</b>${p.old?`<s>${fmt(p.old)}</s>`:""}</div>
-  <p>${esc(p.desc)}</p>
-  <div class="stk" style="color:${p.stock<=0?"var(--bad)":p.stock<=8?"var(--warn)":"var(--ok)"}">${p.stock<=0?"نفدت الكمية":p.stock<=8?"باقي "+num(p.stock)+" قطع بس!":"متوفر في المخزون"}</div>
-  <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn pri" ${p.stock<=0?"disabled":""} onclick="addCart(${p.id})">أضف للسلة 🛒</button>
-  <a class="btn wa" target="_blank" rel="noopener" href="${waLink("أهلاً، عايز أطلب: "+p.name+" بسعر "+p.price+" ج.م")}">اطلب على واتساب</a></div>
-  ${rel.length?`<div style="margin-top:8px"><small style="color:var(--mu)">منتجات مشابهة</small><div style="display:flex;gap:8px;margin-top:6px">${rel.map(x=>`<button onclick="openP(${x.id})" class="chip" style="padding:6px 12px">${x.emoji} ${esc(x.name)}</button>`).join("")}</div></div>`:""}
-  </div></div>
-  <div style="padding:0 26px 26px"><h3 style="margin:14px 0 6px">التقييمات</h3>
-  ${rv.map(x=>`<div class="rv"><b>${esc(x.name)}</b> <span class="stars">${stars(x.r)}</span> <small>${dt(x.d)}</small><div>${esc(x.t)}</div></div>`).join("")||'<div class="rv"><small>كن أول من يقيّم المنتج</small></div>'}
-  <div style="margin-top:12px;display:grid;gap:8px;background:var(--bg);padding:14px;border-radius:16px"><b>أضف تقييمك</b>
-  <input class="inp" id="rn" placeholder="اسمك"><select class="inp" id="rr"><option value="5">★★★★★ ممتاز</option><option value="4">★★★★ جيد جداً</option><option value="3">★★★ جيد</option><option value="2">★★ مقبول</option><option value="1">★ سيئ</option></select>
-  <textarea class="inp" id="rt" rows="2" placeholder="رأيك في المنتج"></textarea><button class="btn pri" onclick="addReview(${p.id})">إرسال التقييم</button></div></div></div>`;
-  $("#modal").classList.add("on");$("#ov").classList.add("on");
-}
-function addReview(pid){
-  const n=$("#rn").value.trim(),t=$("#rt").value.trim();if(!n||!t){toast("اكتب اسمك ورأيك");return}
-  S.reviews.push({pid,name:n,r:+$("#rr").value,t,d:Date.now(),ok:1});save();toast("شكراً على تقييمك ⭐");openP(pid);gridOnly();
-}
-/* cart */
-function openCart(){drawCart();$("#drawer").classList.add("on");$("#ov").classList.add("on")}
-function drawCart(){
-  const T=cartTotals();
-  $("#drawer").innerHTML=`<div class="dh"><span>🛒 سلة المشتريات</span><button class="ic" onclick="closeAll()">✕</button></div>
-  <div class="db">${cart.length?cart.map(i=>{const p=S.products.find(x=>x.id===i.id);return `<div class="ci"><div class="t" style="background:${grad(p.hue)}">${p.emoji}</div><div class="i"><b>${esc(p.name)}</b><span style="color:var(--p);font-weight:700">${fmt(p.price*i.qty)}</span>
-  <div class="qty"><button onclick="qtyC(${p.id},1)">+</button><b>${num(i.qty)}</b><button onclick="qtyC(${p.id},-1)">−</button></div></div><button class="btn bad sm" onclick="qtyC(${p.id},-99)">حذف</button></div>`}).join(""):`<div class="empty"><div style="font-size:56px">🛒</div>السلة فاضية</div>`}</div>
-  ${cart.length?`<div class="df"><div class="cp"><input class="inp" id="cpn" placeholder="كود الخصم" value="${applied||""}"><button class="btn sec" onclick="applyC()">تطبيق</button></div><div class="msg" id="cpm"></div>
-  <div class="row"><span>المجموع</span><b>${fmt(T.sub)}</b></div>${T.disc?`<div class="row" style="color:var(--ok)"><span>الخصم (${applied})</span><b>−${fmt(T.disc)}</b></div>`:""}
-  <div class="row tot"><span>الإجمالي</span><b>${fmt(T.after)}</b></div><small style="color:var(--mu)">الشحن بيتحسب في الخطوة الجاية</small>
-  <button class="btn pri" onclick="checkout()">إتمام الطلب ←</button></div>`:""}`;
-}
-function qtyC(id,d){
-  const i=cart.findIndex(x=>x.id===id),p=S.products.find(x=>x.id===id);if(i<0)return;
-  const q=cart[i].qty+d;if(q<=0)cart.splice(i,1);else if(q>p.stock){toast("المتاح "+num(p.stock)+" بس");return}else cart[i].qty=q;
-  save();drawCart();updBadge();
-}
-function applyC(){
-  const v=$("#cpn").value.trim().toUpperCase(),c=S.coupons.find(x=>x.code===v),T=cartTotals();
-  const m=$("#cpm");
-  if(!c||!c.on){m.className="msg bad";m.textContent="الكود غير صحيح أو منتهي";return}
-  if(T.sub<c.min){m.className="msg bad";m.textContent="الحد الأدنى للطلب "+fmt(c.min);return}
-  applied=v;drawCart();$("#cpm").className="msg ok";$("#cpm").textContent="تم تطبيق الخصم 🎉";
-}
-function checkout(){
-  const T=cartTotals();
-  $("#drawer").innerHTML=`<div class="dh"><span>إتمام الطلب</span><button class="ic" onclick="closeAll()">✕</button></div>
-  <div class="db" style="display:grid;gap:10px;align-content:start"><input class="inp" id="cn" placeholder="الاسم بالكامل"><input class="inp" id="cph" inputmode="tel" placeholder="رقم الموبايل (01xxxxxxxxx)">
-  <select class="inp" id="cg" onchange="shipUpd()">${Object.keys(GOV).map(g=>`<option>${g}</option>`).join("")}</select>
-  <textarea class="inp" id="ca" rows="2" placeholder="العنوان بالتفصيل"></textarea>
-  <select class="inp" id="cpay"><option value="wa">الطلب عبر واتساب</option><option value="cod">الدفع عند الاستلام</option></select></div>
-  <div class="df"><div class="row"><span>المجموع بعد الخصم</span><b>${fmt(T.after)}</b></div><div class="row"><span>الشحن</span><b id="shv"></b></div><div class="row tot"><span>الإجمالي</span><b id="tov"></b></div>
-  <button class="btn wa" onclick="placeOrder()">تأكيد وإرسال على واتساب 💬</button><button class="btn sec" onclick="drawCart()">رجوع</button></div>`;
-  shipUpd();
-}
-function shipUpd(){const T=cartTotals(),s=GOV[$("#cg").value];$("#shv").textContent=fmt(s);$("#tov").textContent=fmt(T.after+s)}
-function placeOrder(){
-  const name=$("#cn").value.trim(),ph=$("#cph").value.trim(),g=$("#cg").value,ad=$("#ca").value.trim(),pay=$("#cpay").value;
-  if(!name||!/^01\d{9}$/.test(ph.replace(/\s/g,""))||!ad){toast("كمّل الاسم ورقم موبايل صحيح والعنوان");return}
-  const T=cartTotals(),ship=GOV[g];
-  const items=cart.map(i=>{const p=S.products.find(x=>x.id===i.id);return{id:p.id,name:p.name,price:p.price,qty:i.qty,emoji:p.emoji,hue:p.hue}});
-  const o={no:S.nextNo++,date:Date.now(),name,phone:ph,gov:g,addr:ad,items,sub:T.sub,disc:T.disc,code:applied||"",ship,total:T.after+ship,status:"new",pay};
-  items.forEach(it=>{const p=S.products.find(x=>x.id===it.id);p.stock=Math.max(0,p.stock-it.qty);p.sold+=it.qty});
-  if(applied){const c=S.coupons.find(x=>x.code===applied);if(c)c.used++}
-  S.orders.unshift(o);
-  const txt=`طلب جديد #${o.no} 🛍️\n`+items.map(i=>`• ${i.name} × ${i.qty} = ${i.price*i.qty} ج.م`).join("\n")+(T.disc?`\nخصم (${applied}): −${T.disc} ج.م`:"")+`\nالشحن (${g}): ${ship} ج.م\nالإجمالي: ${o.total} ج.م\n\nالاسم: ${name}\nالموبايل: ${ph}\nالعنوان: ${g} - ${ad}\nالدفع: ${pay==="cod"?"عند الاستلام":"واتساب"}`;
-  cart=[];applied=null;save();
-  $("#drawer").innerHTML=`<div class="dh"><span>تم استلام طلبك ✅</span><button class="ic" onclick="closeAll();renderStore()">✕</button></div><div class="db" style="text-align:center;padding-top:40px"><div style="font-size:70px">🎉</div><h2>شكراً يا ${esc(name.split(" ")[0])}!</h2><p style="color:var(--mu);margin:8px 0 18px">رقم طلبك <b>#${num(o.no)}</b>. ابعت التفاصيل على واتساب عشان نأكد معاك.</p><a class="btn wa" target="_blank" rel="noopener" href="${waLink(txt)}">افتح واتساب وابعت الطلب 💬</a><p style="margin-top:20px;font-size:13px;color:var(--mu)">الطلب ظهر في لوحة التحكم.<br><a href="#/admin" style="color:var(--p);font-weight:700">شوفه في لوحة التحكم ←</a></p></div>`;
-  updBadge();gridOnly();
-}
-/* ============ ADMIN ============ */
-const TABS=[["dash","📊","الرئيسية"],["orders","📦","الطلبات"],["products","🏷️","المنتجات"],["coupons","🎁","الخصومات"],["reviews","⭐","التقييمات"],["settings","⚙️","الإعدادات"]];
-function renderAdmin(){
-  if(!U.adminOK){
-    $("#app").innerHTML=`<div class="login"><div class="logo" style="justify-content:center;margin-bottom:14px"><i class="grad">🛍️</i>لوحة التحكم</div><p style="color:var(--mu);margin-bottom:16px">دي نسخة تجريبية، ادخل بضغطة واحدة وجرّب كل حاجة.</p><input class="inp" value="demo@nexora.app" readonly style="margin-bottom:8px"><input class="inp" type="password" value="demo1234" readonly style="margin-bottom:14px"><button class="btn pri" style="width:100%" onclick="U.adminOK=true;sessionStorage.setItem('nx_adm','1');renderAdmin()">دخول تجريبي</button><p style="margin-top:14px"><a href="#/" style="color:var(--p)">← رجوع للمتجر</a></p></div><div class="toast" id="toast"></div>`;
-    return;
-  }
-  const t=U.tab,nav=TABS.map(x=>`<button class="${t===x[0]?"on":""}" onclick="U.tab='${x[0]}';renderAdmin();window.scrollTo(0,0)">${x[1]} <span>${x[2]}</span></button>`).join("");
-  $("#app").innerHTML=`<div class="adm"><aside class="side"><div class="logo"><i class="grad">🛍️</i>${esc(S.settings.name)}</div>${nav}<div style="flex:1"></div><a href="#/">🏪 عرض المتجر</a><button onclick="U.dark=!U.dark;theme();renderAdmin()">${U.dark?"☀️ فاتح":"🌙 داكن"}</button><button onclick="U.adminOK=false;sessionStorage.removeItem('nx_adm');renderAdmin()">🚪 خروج</button></aside>
-  <div class="main" id="mainp"></div></div><nav class="mnav">${TABS.map(x=>`<button class="${t===x[0]?"on":""}" onclick="U.tab='${x[0]}';renderAdmin();window.scrollTo(0,0)"><span style="font-size:18px">${x[1]}</span>${x[2]}</button>`).join("")}</nav><div class="modal" id="modal"></div><div class="ov" id="ov" onclick="closeAdm()"></div><div class="toast" id="toast"></div>`;
-  ({dash:aDash,orders:aOrders,products:aProducts,coupons:aCoupons,reviews:aReviews,settings:aSettings})[t]();
-}
-function closeAdm(){$("#modal").classList.remove("on");$("#ov").classList.remove("on")}
-function aDash(){
-  const ok=S.orders.filter(o=>o.status!=="cancel"),rev=ok.reduce((s,o)=>s+o.total,0),nw=S.orders.filter(o=>o.status==="new").length;
-  const low=S.products.filter(p=>p.stock<=8);
-  const days=[];for(let i=6;i>=0;i--){const d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()-i);const e=d.getTime()+864e5;days.push({l:d.toLocaleDateString("ar-EG",{weekday:"short"}),v:ok.filter(o=>o.date>=d.getTime()&&o.date<e).reduce((s,o)=>s+o.total,0)})}
-  const mx=Math.max(1,...days.map(d=>d.v));
-  const top=[...S.products].sort((a,b)=>b.sold-a.sold).slice(0,5);
-  $("#mainp").innerHTML=`<h1>أهلاً 👋 نظرة عامة</h1>
-  <div class="kpis"><div class="kpi"><i>💰</i><small>إجمالي المبيعات</small><b>${fmt(rev)}</b></div><div class="kpi"><i>📦</i><small>عدد الطلبات</small><b>${num(S.orders.length)}</b></div><div class="kpi"><i>🆕</i><small>طلبات جديدة</small><b>${num(nw)}</b></div><div class="kpi"><i>⚠️</i><small>مخزون منخفض</small><b>${num(low.length)}</b></div></div>
-  <div class="two"><div class="panel"><h3>مبيعات آخر ٧ أيام</h3><div class="chart">${days.map(d=>`<div>${d.v?num(d.v):""}<i style="height:${Math.max(3,d.v/mx*120)}px"></i>${d.l}</div>`).join("")}</div></div>
-  <div class="panel"><h3>الأكثر مبيعاً</h3>${top.map(p=>`<div class="row" style="padding:7px 0;border-bottom:1px dashed var(--br)"><span>${p.emoji} ${esc(p.name)}</span><b>${num(p.sold)}</b></div>`).join("")}</div></div>
-  <div class="panel"><h3>آخر الطلبات</h3>${ordersTable(S.orders.slice(0,5))}</div>
-  ${low.length?`<div class="panel"><h3>⚠️ منتجات قربت تخلص</h3>${low.map(p=>`<div class="row" style="padding:6px 0"><span>${p.emoji} ${esc(p.name)}</span><b style="color:${p.stock?"var(--warn)":"var(--bad)"}">${p.stock?num(p.stock)+" قطع":"نفدت"}</b></div>`).join("")}</div>`:""}`;
-}
-function ordersTable(l){
-  if(!l.length)return `<div class="empty">مفيش طلبات</div>`;
-  return `<table><tr><th>#</th><th>العميل</th><th>التاريخ</th><th>الإجمالي</th><th>الحالة</th><th></th></tr>${l.map(o=>`<tr><td>${num(o.no)}</td><td>${esc(o.name)}</td><td>${dt(o.date)}</td><td>${fmt(o.total)}</td>
-  <td><select class="sel" style="padding:4px 8px" onchange="setSt(${o.no},this.value)">${Object.keys(ST).map(k=>`<option value="${k}" ${o.status===k?"selected":""}>${ST[k]}</option>`).join("")}</select></td>
-  <td><button class="btn sec sm" onclick="invoice(${o.no})">🧾 فاتورة</button></td></tr>`).join("")}</table>`;
-}
-function setSt(no,v){const o=S.orders.find(x=>x.no===no);o.status=v;save();toast("اتحدثت الحالة: "+ST[v]);renderAdmin()}
-function aOrders(){
-  const l=S.orders.filter(o=>U.orderFilter==="all"||o.status===U.orderFilter);
-  $("#mainp").innerHTML=`<h1>الطلبات</h1><div class="cats">${[["all","الكل"],...Object.entries(ST)].map(([k,v])=>`<button class="chip ${U.orderFilter===k?"on":""}" onclick="U.orderFilter='${k}';renderAdmin()">${v}${k==="all"?"":" ("+num(S.orders.filter(o=>o.status===k).length)+")"}</button>`).join("")}</div><div class="panel">${ordersTable(l)}</div>`;
-}
-function invoice(no){
-  const o=S.orders.find(x=>x.no===no);
-  $("#modal").innerHTML=`<div class="mbox" style="width:min(720px,100%)"><button class="mx noprint" onclick="closeAdm()">✕</button><div class="invp"><div class="inv"><div class="hd"><div><h2>فاتورة #${num(o.no)}</h2><div>${new Date(o.date).toLocaleDateString("ar-EG",{year:"numeric",month:"long",day:"numeric"})}</div></div><div style="text-align:left"><b style="font-size:20px">${esc(S.settings.name)}</b><div>متجر تجريبي - نكسورا</div></div></div>
-  <p><b>العميل:</b> ${esc(o.name)} | ${esc(o.phone)}<br><b>العنوان:</b> ${esc(o.gov)} - ${esc(o.addr)}<br><b>الدفع:</b> ${o.pay==="cod"?"عند الاستلام":"واتساب"} | <b>الحالة:</b> ${ST[o.status]}</p>
-  <table><tr><th>المنتج</th><th>الكمية</th><th>السعر</th><th>الإجمالي</th></tr>${o.items.map(i=>`<tr><td>${esc(i.name)}</td><td>${num(i.qty)}</td><td>${fmt(i.price)}</td><td>${fmt(i.price*i.qty)}</td></tr>`).join("")}</table>
-  <div style="max-width:260px;margin-right:auto"><div class="row"><span>المجموع</span><b>${fmt(o.sub)}</b></div>${o.disc?`<div class="row"><span>خصم ${esc(o.code)}</span><b>−${fmt(o.disc)}</b></div>`:""}<div class="row"><span>الشحن</span><b>${fmt(o.ship)}</b></div><div class="row tot" style="border-top:2px solid #111;margin-top:6px;padding-top:6px"><span>الإجمالي</span><b>${fmt(o.total)}</b></div></div>
-  <p style="text-align:center;margin-top:22px;color:#777">شكراً لتعاملكم معنا 💜</p></div></div>
-  <div class="noprint" style="padding:0 26px 22px;display:flex;gap:8px;flex-wrap:wrap"><button class="btn pri" onclick="window.print()">🖨️ طباعة / حفظ PDF</button><a class="btn wa" target="_blank" rel="noopener" href="${waLink("فاتورتك رقم "+o.no+" بإجمالي "+o.total+" ج.م. شكراً لتعاملك معنا.")}">إرسال على واتساب</a></div></div>`;
-  $("#modal").classList.add("on");$("#ov").classList.add("on");
-}
-function aProducts(){
-  $("#mainp").innerHTML=`<div class="bar"><h1 style="margin:0">المنتجات (${num(S.products.length)})</h1><button class="btn pri" onclick="editP(0)">➕ منتج جديد</button></div>
-  <div class="panel"><table><tr><th></th><th>الاسم</th><th>القسم</th><th>السعر</th><th>المخزون</th><th></th></tr>${S.products.map(p=>`<tr><td style="font-size:24px">${p.emoji}</td><td>${esc(p.name)}</td><td>${esc(CATS.find(c=>c[0]===p.cat)[1])}</td><td>${fmt(p.price)}</td><td style="color:${p.stock<=0?"var(--bad)":p.stock<=8?"var(--warn)":"var(--ok)"};font-weight:700">${num(p.stock)}</td><td><button class="btn sec sm" onclick="editP(${p.id})">تعديل</button> <button class="btn bad sm" onclick="delP(${p.id})">حذف</button></td></tr>`).join("")}</table></div>`;
-}
-function editP(id){
-  const p=id?S.products.find(x=>x.id===id):{name:"",cat:"fashion",price:100,old:0,stock:10,emoji:"🎁",hue:260,desc:""};
-  $("#modal").innerHTML=`<div class="mbox" style="width:min(560px,100%);padding:24px"><button class="mx" onclick="closeAdm()">✕</button><h2 style="margin-bottom:14px">${id?"تعديل منتج":"منتج جديد"}</h2><div class="fg">
-  <label>الاسم<input class="inp" id="pn" value="${esc(p.name)}"></label><label>القسم<select class="inp" id="pc">${CATS.slice(1).map(c=>`<option value="${c[0]}" ${p.cat===c[0]?"selected":""}>${c[1]}</option>`).join("")}</select></label>
-  <label>السعر<input class="inp" id="pp" type="number" value="${p.price}"></label><label>السعر قبل الخصم<input class="inp" id="po" type="number" value="${p.old}"></label>
-  <label>المخزون<input class="inp" id="ps" type="number" value="${p.stock}"></label><label>أيقونة<input class="inp" id="pe" value="${p.emoji}"></label></div>
-  <label style="display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--mu);margin:12px 0">الوصف<textarea class="inp" id="pd" rows="3">${esc(p.desc)}</textarea></label><button class="btn pri" onclick="saveP(${id})">حفظ</button></div>`;
-  $("#modal").classList.add("on");$("#ov").classList.add("on");
-}
-function saveP(id){
-  const n=$("#pn").value.trim();if(!n){toast("اكتب اسم المنتج");return}
-  const d={name:n,cat:$("#pc").value,price:+$("#pp").value||0,old:+$("#po").value||0,stock:Math.max(0,+$("#ps").value||0),emoji:$("#pe").value||"🎁",desc:$("#pd").value};
-  if(id)Object.assign(S.products.find(x=>x.id===id),d);else S.products.unshift({id:S.nextId++,hue:Math.floor(Math.random()*360),sold:0,...d});
-  save();closeAdm();toast("تم الحفظ ✅");renderAdmin();
-}
-function delP(id){if(!confirm("حذف المنتج؟"))return;S.products=S.products.filter(x=>x.id!==id);cart=cart.filter(x=>x.id!==id);save();renderAdmin()}
-function aCoupons(){
-  $("#mainp").innerHTML=`<h1>أكواد الخصم</h1><div class="panel"><table><tr><th>الكود</th><th>النوع</th><th>القيمة</th><th>حد أدنى</th><th>اتستخدم</th><th>مفعّل</th><th></th></tr>${S.coupons.map((c,i)=>`<tr><td><b>${esc(c.code)}</b></td><td>${c.type==="pct"?"نسبة":"مبلغ ثابت"}</td><td>${c.type==="pct"?num(c.val)+"%":fmt(c.val)}</td><td>${fmt(c.min)}</td><td>${num(c.used)}</td><td><button class="btn sec sm" onclick="S.coupons[${i}].on=!S.coupons[${i}].on;save();renderAdmin()">${c.on?"✅ شغال":"⛔ موقوف"}</button></td><td><button class="btn bad sm" onclick="S.coupons.splice(${i},1);save();renderAdmin()">حذف</button></td></tr>`).join("")}</table></div>
-  <div class="panel"><h3>كود جديد</h3><div class="fg"><label>الكود<input class="inp" id="kc" placeholder="SALE15"></label><label>النوع<select class="inp" id="kt"><option value="pct">نسبة %</option><option value="fix">مبلغ ثابت</option></select></label><label>القيمة<input class="inp" id="kv" type="number" value="10"></label><label>حد أدنى للطلب<input class="inp" id="km" type="number" value="0"></label></div><button class="btn pri" style="margin-top:12px" onclick="addCoupon()">إضافة الكود</button></div>`;
-}
-function addCoupon(){
-  const c=$("#kc").value.trim().toUpperCase();if(!c||S.coupons.some(x=>x.code===c)){toast("الكود فاضي أو مكرر");return}
-  S.coupons.push({code:c,type:$("#kt").value,val:+$("#kv").value||0,min:+$("#km").value||0,on:true,used:0});save();toast("تمت الإضافة 🎁");renderAdmin();
-}
-function aReviews(){
-  const l=[...S.reviews].sort((a,b)=>b.d-a.d);
-  $("#mainp").innerHTML=`<h1>التقييمات</h1><div class="panel">${l.map(x=>{const p=S.products.find(y=>y.id===x.pid);return `<div class="rv" style="display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap"><div><b>${esc(x.name)}</b> <span class="stars">${stars(x.r)}</span> <small>${p?esc(p.name):""} · ${dt(x.d)}</small><div>${esc(x.t)}</div></div><div style="display:flex;gap:6px"><button class="btn sec sm" onclick="togRv(${S.reviews.indexOf(x)})">${x.ok?"إخفاء":"نشر"}</button><button class="btn bad sm" onclick="delRv(${S.reviews.indexOf(x)})">حذف</button></div></div>`}).join("")||'<div class="empty">مفيش تقييمات</div>'}</div>`;
-}
-function togRv(i){S.reviews[i].ok=S.reviews[i].ok?0:1;save();renderAdmin()}
-function delRv(i){S.reviews.splice(i,1);save();renderAdmin()}
-function aSettings(){
-  $("#mainp").innerHTML=`<h1>الإعدادات</h1><div class="panel"><div class="fg"><label>اسم المتجر<input class="inp" id="sn" value="${esc(S.settings.name)}"></label><label>رقم واتساب الطلبات (بالكود الدولي)<input class="inp" id="sw" inputmode="tel" placeholder="2010xxxxxxxx" value="${esc(S.settings.wa)}"></label></div>
-  <label style="display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--mu);margin:12px 0">العبارة الرئيسية<input class="inp" id="st" value="${esc(S.settings.tag)}"></label><button class="btn pri" onclick="S.settings={name:$('#sn').value||'متجري',wa:$('#sw').value,tag:$('#st').value};save();toast('تم الحفظ ✅');renderAdmin()">حفظ</button></div>
-  <div class="panel"><h3>بيانات العرض</h3><p style="color:var(--mu);margin-bottom:10px">كل التغييرات بتتحفظ على جهازك بس. تقدر ترجّع البيانات التجريبية الأصلية.</p><button class="btn bad" onclick="if(confirm('إرجاع البيانات التجريبية؟')){localStorage.removeItem(KEY);localStorage.removeItem(KEY+'_c');location.reload()}">↺ إعادة ضبط العرض</button></div>`;
-}
-route();
-</script>
+
+<div class="announce">توصيل مجاني للطلبات فوق <b>1,500 ج.م</b> داخل القاهرة والجيزة · الدفع عند الاستلام متاح</div>
+
+<header class="header" id="hdr">
+  <div class="wrap hrow">
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="فتح القائمة">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <a class="brand" href="#/">
+      <span class="brand-mark">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="9" width="18" height="12" rx="2"/><path d="M3 13h18M12 9v12"/>
+          <path d="M12 9S9.6 3.4 7.2 4.8 8.4 9 12 9zM12 9s2.4-5.6 4.8-4.2S15.6 9 12 9z"/>
+        </svg>
+      </span>
+      <span>
+        <span class="brand-name">لمسة فرح</span>
+        <span class="brand-tag">هدايا وورود بتتجهز على مزاجك</span>
+      </span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#/" data-nav="home">الرئيسية</a>
+      <a href="#/shop" data-nav="shop">كل الهدايا</a>
+      <a href="#/o/birthday" data-nav="occ">المناسبات</a>
+      <a href="#/delivery" data-nav="delivery">التوصيل</a>
+      <a href="#/contact" data-nav="contact">تواصل معنا</a>
+    </nav>
+    <form class="searchbar" id="searchForm" role="search">
+      <input id="q" type="search" placeholder="بتدور على هدية إيه؟" aria-label="ابحث عن هدية" autocomplete="off">
+      <span class="si">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </span>
+    </form>
+    <div class="hact">
+      <a class="icon-btn" href="#/cart" aria-label="السلة">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>
+        </svg>
+        <span class="badge" id="cartBadge" hidden>0</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mm" aria-hidden="true">
+  <div class="mm-panel">
+    <div class="mm-head">
+      <b>القائمة</b>
+      <button class="icon-btn" id="mmClose" aria-label="إغلاق">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <a href="#/">الرئيسية</a>
+    <a href="#/shop">كل الهدايا</a>
+    <a href="#/c/boxes">بوكسات هدايا</a>
+    <a href="#/c/flowers">ورد وشوكولاتة</a>
+    <a href="#/c/perfumes">عطور وبخور</a>
+    <a href="#/c/accessories">إكسسوارات</a>
+    <a href="#/c/decor">ديكور البيت</a>
+    <a href="#/delivery">التوصيل والأسعار</a>
+    <a href="#/returns">الاستبدال والاسترجاع</a>
+    <a href="#/about">مين إحنا</a>
+    <a href="#/contact">تواصل معنا</a>
+  </div>
+</div>
+
+<main id="app"></main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <span class="brand-name" style="font-size:20px;font-weight:800">لمسة فرح</span>
+        <p>بنختار الهدية ونغلفها ونكتب كارت الإهداء بإيدينا، ونوصلها لباب البيت. من القاهرة لكل القاهرة والجيزة والمحافظات.</p>
+      </div>
+      <div class="foot-col">
+        <h4>المتجر</h4>
+        <a href="#/shop">كل الهدايا</a>
+        <a href="#/c/boxes">بوكسات هدايا</a>
+        <a href="#/c/flowers">ورد وشوكولاتة</a>
+        <a href="#/c/perfumes">عطور وبخور</a>
+        <a href="#/c/decor">ديكور البيت</a>
+      </div>
+      <div class="foot-col">
+        <h4>المساعدة</h4>
+        <a href="#/delivery">التوصيل والأسعار</a>
+        <a href="#/returns">الاستبدال والاسترجاع</a>
+        <a href="#/about">مين إحنا</a>
+        <a href="#/contact">تواصل معنا</a>
+      </div>
+      <div class="foot-col foot-contact">
+        <h4>تواصل معنا</h4>
+        <a href="https://wa.me/201124675297" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.7-.1a12 12 0 0 1-3.6-2.2 11 11 0 0 1-2.2-3.2c-.2-.6-.2-1.2 0-1.7.2-.4.7-.9 1-1 .2-.1.5-.1.7.4l.7 1.6c.1.2 0 .4-.1.6l-.4.5c-.1.1-.2.3-.1.5.3.7.9 1.4 1.5 1.9.5.4 1 .7 1.5.9.2.1.4 0 .5-.1l.5-.6c.1-.2.3-.2.5-.1l1.5.7c.3.2.4.3.4.5s0 .4-.1.6z"/></svg>
+          0112 467 5297
+        </a>
+        <a href="mailto:nexorateam782@gmail.com">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          nexorateam782@gmail.com
+        </a>
+        <p>كل يوم من 10 صباحاً لـ 9 مساءً</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="yr">2026</span> لمسة فرح. كل الحقوق محفوظة.</span>
+      <div class="pays">
+        <span class="pay">الدفع عند الاستلام</span>
+        <span class="pay">إنستاباي</span>
+        <span class="pay">فيزا / ماستركارد</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg>
+  <span id="toastMsg"></span>
+</div>
+
+<script src="app.js" defer></script>
 </body>
 </html>
