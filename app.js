@@ -8,6 +8,8 @@ const EMAIL = 'nexorateam782@gmail.com';
 const FREE_SHIP = 1500;
 const CART_KEY = 'lf_cart_v1';
 const ORDER_KEY = 'lf_orders_v1';
+const ORDERS_API = 'https://script.google.com/macros/s/AKfycbzSoDIWCDSyjKq7Vi8mUlUHHRqj209i4rLjcfM2r_PimWPNYFaU4NQFmE-feL_2MVz2/exec';
+const PENDING_KEY = 'lf_pending_v1';
 
 const CATS = [
   { id: 'boxes',       name: 'بوكسات هدايا',  desc: 'جاهزة للإهداء',   img: '4-sabah-kheir-box.webp' },
@@ -611,6 +613,8 @@ function placeOrder(e) {
   orders.unshift(order);
   localStorage.setItem(ORDER_KEY, JSON.stringify(orders.slice(0, 30)));
 
+  submitOrder(order);
+
   cart = [];
   saveCart(); paintBadge();
   location.hash = '#/order/' + no;
@@ -818,3 +822,46 @@ window.addEventListener('scroll', () => {
   paintBadge();
   render();
 })();
+
+/* ---------- order capture ---------- */
+function submitOrder(order) {
+  fetch(ORDERS_API, {
+    method: 'POST',
+    headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+    body: JSON.stringify({ action: 'order', order: order }),
+    keepalive: true
+  }).then(function (r) { return r.ok ? r.json() : Promise.reject(new Error('http')); })
+    .then(function (j) { if (!j || !j.ok) queueOrder(order); })
+    .catch(function () { queueOrder(order); });
+}
+
+function queueOrder(order) {
+  try {
+    var q = JSON.parse(localStorage.getItem(PENDING_KEY) || '[]');
+    if (!Array.isArray(q)) q = [];
+    if (q.some(function (o) { return o.no === order.no; })) return;
+    q.push(order);
+    localStorage.setItem(PENDING_KEY, JSON.stringify(q.slice(-40)));
+  } catch (e) {}
+}
+
+function flushPending() {
+  var q = [];
+  try { q = JSON.parse(localStorage.getItem(PENDING_KEY) || '[]'); } catch (e) { return; }
+  if (!Array.isArray(q) || !q.length) return;
+  var left = [];
+  q.forEach(function (o) {
+    fetch(ORDERS_API, {
+      method: 'POST',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify({ action: 'order', order: o })
+    }).then(function (r) { return r.ok ? r.json() : Promise.reject(new Error('http')); })
+      .then(function (j) { if (!j || !j.ok) left.push(o); })
+      .catch(function () { left.push(o); });
+  });
+  setTimeout(function () {
+    try { localStorage.setItem(PENDING_KEY, JSON.stringify(left)); } catch (e) {}
+  }, 5000);
+}
+
+flushPending();
